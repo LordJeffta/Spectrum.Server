@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Api/Spectrum.Server.Api.csproj" />
+  <Project Path="Application/Spectrum.Server.Application.csproj" />
+  <Project Path="Domain/Spectrum.Server.Domain.csproj" />
+  <Project Path="Infrastructure/Spectrum.Server.Infrastructure.csproj" />
+</Solution>

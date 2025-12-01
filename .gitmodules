@@ -1,0 +1,12 @@
+[submodule "Api"]
+	path = Api
+	url = git@github.com:LordJeffta/Spectrum.Server.Api.git
+[submodule "Application"]
+	path = Application
+	url = git@github.com:LordJeffta/Spectrum.Server.Application.git
+[submodule "Infrastructure"]
+	path = Infrastructure
+	url = git@github.com:LordJeffta/Spectrum.Server.Infrastructure.git
+[submodule "Domain"]
+	path = Domain
+	url = git@github.com:LordJeffta/Spectrum.Server.Domain.git
